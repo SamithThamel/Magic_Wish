@@ -1,4 +1,4 @@
-**# 🎉 Birthday Wish Website
+# 🎉 Birthday Wish Website
 
 A stunning, interactive single-page birthday greeting website featuring immersive animations, personalized messages, and cinematic visual effects.
 
@@ -205,7 +205,7 @@ Contributions, issues, and feature requests are welcome!
 
 ## 👨‍💻 Author
 
-Created with Samith devinda ❤️ for making birthdays special
+Created with ❤️ for making birthdays special
 
 ## 🌟 Acknowledgments
 
@@ -215,5 +215,4 @@ Created with Samith devinda ❤️ for making birthdays special
 
 ---
 
-**Made with Dew soft💜 and lots of ✨**
-**
+**Made with 💜 and lots of ✨**

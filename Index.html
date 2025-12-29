@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Experience</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <!-- Username Entry Portal -->
+    <div id="entry-portal" class="portal-container">
+        <!-- Login Page Background Video -->
+        <video id="login-bg-video" class="login-bg-video" autoplay loop muted playsinline>
+            <source src="Login animation.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="glassmorphism-card">
+            <h1 class="portal-title">Pass Your Name to see the magic✨</h1>
+            <input 
+                type="text" 
+                id="username-input" 
+                class="username-input" 
+                placeholder="Enter your name"
+                maxlength="20"
+            >
+            <button id="continue-btn" class="continue-btn">
+                <span>Continue</span>
+                <div class="btn-glow"></div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Experience Page -->
+    <div id="main-page" class="main-page hidden">
+        <!-- Background Video -->
+        <video id="bg-video" class="bg-video" autoplay loop muted playsinline>
+            <source src="BirthDay Wish.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Snow/Particle Canvas -->
+        <canvas id="snow-canvas" class="snow-canvas"></canvas>
+
+        <!-- Greeting Container -->
+        <div class="greeting-container">
+            <h1 id="greeting-text" class="greeting-text"></h1>
+        </div>
+
+        <!-- Audio Control -->
+        <div id="audio-control" class="audio-control">
+            <svg id="audio-icon" class="audio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+                <path id="sound-waves" d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+        </div>
+
+        <!-- Background Audio -->
+        <audio id="bg-audio" loop>
+            <source src="Birthday Song.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>Created with <i class="fa-solid fa-heart"></i> by Samith Devinda | All rights reserved © 2025</p>
+        </footer>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
